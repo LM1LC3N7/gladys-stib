@@ -3,8 +3,7 @@
 **Unofficial connector, not affiliated with STIB-MIVB.** It brings the
 Brussels metros, trams and buses into Gladys through the STIB-MIVB open data
 published on the [Belgian Mobility open data portal](https://data.belgianmobility.io/).
-STIB-MIVB is a trademark of the Société des Transports Intercommunaux de
-Bruxelles. Source of the data: STIB-MIVB – Open Data (CC BY 4.0).
+Source of the data: STIB-MIVB – Open Data (CC BY 4.0).
 
 ## What you get
 
@@ -82,3 +81,5 @@ this action is the first of the scene).
 The integration sends the portal only the platform ids it reads, and the
 subscription key in a header. The house location is used inside the
 integration to pick the nearest stops and never leaves it.
+
+STIB, MIVB and their logos are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by STIB-MIVB.

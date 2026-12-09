@@ -67,3 +67,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0. The data: STIB-MIVB – Open Data, CC BY 4.0.
+
+STIB, MIVB and their logos are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by STIB-MIVB.

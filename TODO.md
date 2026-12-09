@@ -46,3 +46,7 @@
   stop" trigger.
 - De Lijn and TEC as sister integrations (the same portal publishes their
   GTFS-RT feeds).
+
+## Decisions
+
+- Logo (2026-12-09): none. https://www.stib-mivb.be answers 429 to a plain request (blocked page = unreadable: no logo, no brand rules, no owner readable): marks attributed to "their respective owner"; the earlier owner name (not read on the site) removed.
